@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Álvaro Pardo Peralta | Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">AP</a>
+      <div class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-greeting">Hola, soy</span>
+      <h1 class="hero-title">Álvaro Pardo Peralta</h1>
+      <p class="hero-subtitle">Full Stack Developer</p>
+      <div class="hero-cta">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-secondary">Contactar</a>
+      </div>
+    </div>
+    <div class="hero-bg"></div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="proyectos" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Proyectos destacados</h2>
+        <p>Una selección de mi trabajo reciente</p>
+      </div>
+
+      <!-- PROJECT 1 -->
+      <article class="project">
+        <div class="project-images">
+          <div class="project-image-main">
+            <img src="img/homeGea.png" alt="GEA Seeds Homepage" />
+          </div>
+          <div class="project-image-grid">
+            <img src="img/modal.png" alt="GEA Seeds Modal" />
+            <img src="img/graficas.png" alt="GEA Seeds Analytics" />
+          </div>
+        </div>
+        <div class="project-content">
+          <span class="project-category">E-commerce</span>
+          <h3 class="project-title">GEA Seeds</h3>
+          <p class="project-description">
+            Desarrollo completo y mantenimiento de plataforma e-commerce en Prestashop. 
+            Implementación de personalización avanzada de estilos, optimización de rendimiento 
+            web, mejoras SEO y desarrollo de componentes personalizados incluyendo modal de 
+            compra y carrito interactivo.
+          </p>
+          <div class="project-tags">
+            <span>Prestashop</span>
+            <span>Smarty</span>
+            <span>JavaScript</span>
+            <span>CSS</span>
+            <span>SEO</span>
+          </div>
+          <a href="https://geaseeds.com/es/" target="_blank" class="project-link">
+            Ver proyecto
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="project project-reverse">
+        <div class="project-images project-images-mobile">
+          <div class="mobile-mockups">
+            <div class="mobile-frame">
+              <img src="img/captura3sbd.png" alt="GatoSBD App" />
+            </div>
+            <div class="mobile-frame">
+              <img src="img/captura2sbd.png" alt="GatoSBD Mobile" />
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <span class="project-category">Web App</span>
+          <h3 class="project-title">GatoSBD</h3>
+          <p class="project-description">
+            Aplicación web progresiva orientada al powerlifting y entrenamiento de fuerza 
+            para atletas principiantes. Arquitectura mobile-first con gestión de estado 
+            avanzada y utilizada activamente por usuarios reales en su rutina diaria de 
+            entrenamiento.
+          </p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>Vue</span>
+            <span>JavaScript</span>
+            <span>PWA</span>
+            <span>Mobile-First</span>
+          </div>
+          <a href="https://gatosbd.netlify.app" target="_blank" class="project-link">
+            Ver proyecto
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="sobre-mi" class="about">
+    <div class="container">
+      <div class="about-content">
+        <h2>Sobre mí</h2>
+        <div class="about-text">
+          <p>
+            Soy un desarrollador Full Stack titulado en Diseño de Aplicaciones Web, 
+            con experiencia en proyectos reales en producción. Mi enfoque principal 
+            se centra en el desarrollo frontend, la optimización de rendimiento y 
+            la creación de experiencias de usuario excepcionales.
+          </p>
+          <p>
+            Me apasiona transformar ideas complejas en soluciones digitales elegantes 
+            y funcionales, siempre manteniendo los más altos estándares de calidad y 
+            las mejores prácticas de desarrollo.
+          </p>
+        </div>
+        <div class="about-skills">
+          <div class="skill-category">
+            <h4>Frontend</h4>
+            <ul>
+              <li>React & Vue</li>
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript ES6+</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h4>Backend</h4>
+            <ul>
+              <li>Prestashop</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h4>Herramientas</h4>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>SEO</li>
+              <li>Performance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <footer id="contacto" class="contact">
+    <div class="container">
+      <div class="contact-content">
+        <h2>Hablemos</h2>
+        <p class="contact-subtitle">
+          ¿Tienes un proyecto en mente? Estoy disponible para nuevas oportunidades.
+        </p>
+        <div class="contact-info">
+          <a href="mailto:tuemail@email.com" class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            alvaropardoperalta@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/alvaro-pardo-peralta-15b6a3273/" class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/alvaro05p" class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Álvaro Pardo Peralta. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
